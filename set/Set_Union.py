@@ -1,1 +1,0 @@
-print(set.union(set(range(1, 8, 2)), set(range(3, 12, 3)), set(range(4, 19, 4))))  

@@ -1,5 +1,0 @@
-The Grocery List:
-cheese: 9
-milk: 5
-agg: 3
-bread: 1
