@@ -1,0 +1,26 @@
+s1 = input("Enter A: ")
+A = set(s1.split())
+s2 = input("Enter B: ")
+B = set(s2.split()) 
+print("A =", A)
+print("B =", B)
+A.intersection_update(B) 
+print("A is intersection A, B =", A)
+B.symmetric_difference_update(A)
+print("B is symmetric difference B, A", B)
+delE = input("enter an element for delete from A: ")
+A.discard(delE)
+print("A =", A)
+delE = input("Enter an element for remove from B: ")
+B.remove(delE)
+print("E =", B) 
+A.clear()
+print("A =", A)
+print("Pop elements from B: ", end ="") 
+while 1: 
+    if len(B) == 0:
+        break 
+    else: 
+         print(B.pop(), end =" ")
+print()
+print("B =", B)     

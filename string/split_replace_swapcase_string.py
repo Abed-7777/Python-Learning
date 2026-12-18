@@ -1,0 +1,12 @@
+s = str(input("Enter a statement: "))
+print("Len is ", len(s))
+s = s.swapcase()
+print(s) 
+s1 = str(input("Enter a string: "))
+print("Count is ", s.count(s1))
+old = str(input("Enter old string: "))
+new = str(input("Enter new string: "))
+s = s.replace(old, new)
+words = s.split(" ")
+for i in words:
+    print(i, end ="      ") 

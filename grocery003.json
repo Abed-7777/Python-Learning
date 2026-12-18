@@ -1,0 +1,22 @@
+[
+    {
+        "name": "milk",
+        "qty": 2
+    },
+    {
+        "name": "bread",
+        "qty": 1
+    },
+    {
+        "name": "cheese",
+        "qty": 9
+    },
+    {
+        "name": "egg",
+        "qty": 3
+    },
+    {
+        "name": "milk",
+        "qty": 3
+    }
+]

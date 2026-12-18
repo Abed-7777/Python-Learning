@@ -1,0 +1,5 @@
+print(set.difference({1, 2, 3, 4, 5, 8, 9}, set(range(1, 7)))) 
+print({1, 2, 3, 4, 5, 8, 9}.difference(set(range(1, 7)))) 
+print("-" * 60)
+print(set.intersection({1, 2, 3, 4, 5, 8}), (set(range(1, 7)), set(range(2, 19, 2))))  
+print({1, 2, 3, 4, 5, 8}.intersection(set(range(1, 7)), set(range(2, 10, 2)))) 

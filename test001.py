@@ -1,0 +1,1 @@
+print(list(filter(None, [1, "", "sddd", [], "zzz", [23]])))  

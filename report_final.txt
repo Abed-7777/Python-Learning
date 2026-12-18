@@ -1,0 +1,11 @@
+
+Grocery Report: 
+Unique Product: 4
+Total Quantity: 18
+Most Expensive: cheese at $ 5.5
+
+Full List (A - Z)
+bread: 1
+cheese: 9
+egg: 3
+milk: 5
